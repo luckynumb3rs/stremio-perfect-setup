@@ -401,7 +401,7 @@
           "type": "string_set",
           "value": [
             "intro",
-            "outro",
+            "movie-credits",
             "recap"
           ]
         },
@@ -494,6 +494,12 @@
           "value": 2
         },
         "stream_auto_play_prefer_bingegroup_next_episode": {
+          "type": "boolean",
+          "value": true
+        }
+      },
+      "plugin_settings": {
+        "group_streams_by_repository": {
           "type": "boolean",
           "value": true
         }
@@ -640,7 +646,7 @@
           "type": "string_set",
           "value": [
             "intro",
-            "outro",
+            "movie-credits",
             "recap"
           ]
         },
@@ -661,6 +667,12 @@
           "value": 168
         },
         "stream_auto_play_next_episode_enabled": {
+          "type": "boolean",
+          "value": true
+        }
+      },
+      "plugin_settings": {
+        "group_streams_by_repository": {
           "type": "boolean",
           "value": true
         }
