@@ -210,9 +210,10 @@ STATIC_TMDB_REQUESTS = {
 }
 
 FOLDER_REQUEST_OVERRIDES = {
-    # The anime folder is backed by MAL sources in the collection JSON. For backdrop
-    # generation we still want a representative TMDB image pool, so we override it.
-    "collections.discover.trakt": [
+    # Recommended is backed by personalized Trakt sources in the collection JSON.
+    # Trakt requires user authentication, so use representative TMDB popular lists
+    # for backdrop generation instead of trying to access the personalized catalogs.
+    "collections.discover.recommended": [
         "movie:/movie/popular?language=en-US",
         "tv:/tv/popular?language=en-US",
     ],
